@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+Disallow: /rens-gabin-bar/404.html
+
+Sitemap: https://web-kue.github.io/rens-gabin-bar/sitemap.xml
